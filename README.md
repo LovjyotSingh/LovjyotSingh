@@ -16,14 +16,14 @@ B.Tech in Computer Science from USICT, GGSIPU (2026), based in Faridabad, Delhi 
 
 ## Highlights
 
-- **500 of 500 seats sold, 0 oversold** when 10,000 concurrent buyers, each with a JWT, hit [Surge](https://github.com/LovjyotSingh/surge) through nginx and the API gateway
-- **1,133 automated tests** in Surge, with CodeQL, OSV, Trivy and Dependabot in CI
+- **500 of 500 seats sold, 0 oversold** when 10,000 concurrent buyers, each with a JWT, hit [Surge](https://github.com/LovjyotSingh/Surge) through nginx and the API gateway
+- **1,240 automated tests** in Surge, with CodeQL, OSV, Trivy and Dependabot in CI, and a Jenkins pipeline that smoke-tests every build on a throwaway Kubernetes cluster
 - **4 live apps** on Vercel, each with its full source here
 - **200+ DSA problems** solved, with solutions in [Leetcode](https://github.com/LovjyotSingh/Leetcode)
 
 ## Featured projects
 
-### [Surge](https://github.com/LovjyotSingh/surge) · flash-sale ticket booking on Java microservices
+### [Surge](https://github.com/LovjyotSingh/Surge) · flash-sale ticket booking on Java microservices
 
 When a sale opens, thousands of people try to book a few hundred seats in the same second. Surge sells every seat exactly once.
 
@@ -31,8 +31,10 @@ When a sale opens, thousands of people try to book a few hundred seats in the sa
 - **8 Spring Boot services** on Java 25 virtual threads, behind Spring Cloud Gateway with RS256 JWT and token-bucket rate limits, plus Eureka, Config Server and Resilience4j circuit breakers and bulkheads.
 - **Event-driven.** A Kafka transactional outbox and audit log, RabbitMQ ticket jobs with a dead-letter queue, Elasticsearch fuzzy and geo search, and signed QR-code PDF tickets sent by email.
 - **Hardened.** TLS 1.2/1.3 at nginx, file-based secrets, per-service credentials and a gateway-signed identity token that every service verifies.
+- **Observable.** Prometheus metrics, Grafana dashboards, OpenTelemetry traces in Zipkin and JSON logs in Kibana, with alerts sent by email.
+- **Runs on Kubernetes.** The same platform on kind with Kustomize, restricted Pod Security, 20 network policies and a CPU autoscaler. A Jenkins pipeline runs the tests, scans the images with Trivy and deploys every build to a throwaway cluster for a smoke test.
 
-`Java 25` `Spring Boot 4` `Spring Cloud` `Kafka` `RabbitMQ` `Redis` `MySQL` `Elasticsearch` `React` `Docker`
+`Java 25` `Spring Boot 4` `Spring Cloud` `Kafka` `RabbitMQ` `Redis` `MySQL` `Elasticsearch` `React` `Docker` `Kubernetes` `Jenkins` `Prometheus` `Grafana`
 
 ### [OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI) · [live](https://offer-forge-ai.vercel.app) · AI mock interviews
 
@@ -63,7 +65,7 @@ When a sale opens, thousands of people try to book a few hundred seats in the sa
 | **Backend** | Spring Boot, Spring Cloud, Node.js, Express, REST APIs, microservices |
 | **Frontend** | React, Next.js, Vite, Tailwind CSS |
 | **Data and messaging** | MySQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ |
-| **DevOps and testing** | Docker, GitHub Actions, Vercel, JUnit 5, Testcontainers, Vitest |
+| **DevOps and testing** | Docker, Kubernetes, Jenkins, GitHub Actions, Prometheus, Grafana, Vercel, JUnit 5, Testcontainers, Vitest |
 
 ## Contact
 
