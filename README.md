@@ -70,3 +70,7 @@ When a sale opens, thousands of people try to book a few hundred seats in the sa
 ## Contact
 
 Email me at **lovjyotsinghofficial@gmail.com**, or find me on [LinkedIn](https://www.linkedin.com/in/lovjyotsingh). Working examples of SyncFlow, OfferForge AI and Gridline run right on my [portfolio](https://lovjyotsingh.github.io).
+
+---
+
+All my projects are © 2026 Lovjyot Singh, all rights reserved. Each repository's LICENSE has the terms. Please ask before reusing any of them.
