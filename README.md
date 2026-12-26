@@ -1,22 +1,16 @@
 <a href="https://lovjyotsingh.github.io/"><img src="./art/workstation.svg" width="100%" alt="Lovjyot Singh — Software Engineer. Open my interactive portfolio."></a>
 
 <p align="center">
-  <a href="https://lovjyotsingh.github.io/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
-  <a href="https://lovjyotsingh.github.io/Lovjyot_Singh_Resume.pdf"><strong>Resume</strong></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/lovjyotsingh"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:lovjyotsinghofficial@gmail.com"><strong>Email</strong></a>
+  <a href="https://lovjyotsingh.github.io/">Portfolio</a> · <a href="https://lovjyotsingh.github.io/Lovjyot_Singh_Resume.pdf">Resume</a> · <a href="https://www.linkedin.com/in/lovjyotsingh">LinkedIn</a> · <a href="mailto:lovjyotsinghofficial@gmail.com">Email</a>
 </p>
 
 I’m Lovjyot, a software engineer in Delhi NCR. I build web apps where timing matters. Who gets the last ticket when two buyers click at once? What happens when two teammates edit the same page offline?
 
 <p align="center"><strong>Pick a disk to try a demo</strong></p>
 
+<!-- Keep the disk links adjacent so inline whitespace never wraps the last disk on phones. -->
 <p align="center">
-  <a href="https://lovjyotsingh.github.io/#surge-demo"><img src="./art/surge.svg" width="19%" alt="Surge — watch the booking flow and explore the load test"></a>
-  <a href="https://lovjyotsingh.github.io/#hooklens-demo"><img src="./art/hooklens.svg" width="19%" alt="Hooklens — inspect a webhook"></a>
-  <a href="https://lovjyotsingh.github.io/#syncflow-demo"><img src="./art/syncflow.svg" width="19%" alt="SyncFlow — try editing offline"></a>
-  <a href="https://lovjyotsingh.github.io/#gridline-demo"><img src="./art/gridline.svg" width="19%" alt="Gridline — edit a spreadsheet"></a>
-  <a href="https://lovjyotsingh.github.io/#offerforge-demo"><img src="./art/offerforge.svg" width="19%" alt="OfferForge AI — see how an interview answer is scored"></a>
+  <a href="https://lovjyotsingh.github.io/#surge-demo"><img src="./art/surge.svg" width="20%" alt="Surge — watch the booking flow and explore the load test"></a><a href="https://lovjyotsingh.github.io/#hooklens-demo"><img src="./art/hooklens.svg" width="20%" alt="Hooklens — inspect a webhook"></a><a href="https://lovjyotsingh.github.io/#syncflow-demo"><img src="./art/syncflow.svg" width="20%" alt="SyncFlow — try editing offline"></a><a href="https://lovjyotsingh.github.io/#gridline-demo"><img src="./art/gridline.svg" width="20%" alt="Gridline — edit a spreadsheet"></a><a href="https://lovjyotsingh.github.io/#offerforge-demo"><img src="./art/offerforge.svg" width="20%" alt="OfferForge AI — see how an interview answer is scored"></a>
 </p>
 
 ## Inside the projects
