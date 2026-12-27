@@ -10,7 +10,7 @@ I’m Lovjyot, a software engineer in Delhi NCR. I build web apps where timing m
 
 <!-- Keep the disk links adjacent so inline whitespace never wraps the last disk on phones. -->
 <p align="center">
-  <a href="https://lovjyotsingh.github.io/#surge-demo"><img src="./art/surge.svg" width="20%" alt="Surge — watch the booking flow and explore the load test"></a><a href="https://lovjyotsingh.github.io/#hooklens-demo"><img src="./art/hooklens.svg" width="20%" alt="Hooklens — inspect a webhook"></a><a href="https://lovjyotsingh.github.io/#syncflow-demo"><img src="./art/syncflow.svg" width="20%" alt="SyncFlow — try editing offline"></a><a href="https://lovjyotsingh.github.io/#gridline-demo"><img src="./art/gridline.svg" width="20%" alt="Gridline — edit a spreadsheet"></a><a href="https://lovjyotsingh.github.io/#offerforge-demo"><img src="./art/offerforge.svg" width="20%" alt="OfferForge AI — see how an interview answer is scored"></a>
+  <a href="https://lovjyotsingh.github.io/#surge-demo"><img src="./art/surge.svg" width="16%" alt="Surge — watch the booking flow and explore the load test"></a><a href="https://lovjyotsingh.github.io/#hooklens-demo"><img src="./art/hooklens.svg" width="16%" alt="Hooklens — inspect a webhook"></a><a href="https://lovjyotsingh.github.io/#syncflow-demo"><img src="./art/syncflow.svg" width="16%" alt="SyncFlow — try editing offline"></a><a href="https://lovjyotsingh.github.io/#gridline-demo"><img src="./art/gridline.svg" width="16%" alt="Gridline — edit a spreadsheet"></a><a href="https://lovjyotsingh.github.io/#offerforge-demo"><img src="./art/offerforge.svg" width="16%" alt="OfferForge AI — see how an interview answer is scored"></a><a href="https://lovjyotsingh.github.io/#payloom-demo"><img src="./art/payloom.svg" width="16%" alt="Payloom — preview a wallet payment and retry"></a>
 </p>
 
 ## Inside the projects
@@ -32,19 +32,21 @@ I built the services in Java and Spring Boot, with a React frontend. Jenkins run
 **[Hooklens](https://github.com/LovjyotSingh/Hooklens)** · Webhook inspector · [30-second walkthrough](https://lovjyotsingh.github.io/#hooklens-demo) · [Live app](https://hooklens-black.vercel.app/)<br>
 Capture a request, check its signature and replay it against your server. I used Python, FastAPI and PostgreSQL to keep rate limits consistent across serverless instances.
 
-**[SyncFlow](https://github.com/LovjyotSingh/SyncFlow)** · Collaborative editor · [Live app](https://syncflow-sss.vercel.app/)<br>
+**[SyncFlow](https://github.com/LovjyotSingh/SyncFlow)** · Collaborative editor · [30-second walkthrough](https://lovjyotsingh.github.io/#syncflow-demo) · [Live app](https://syncflow-sss.vercel.app/)<br>
 Go offline, edit a shared page, then reconnect. I built a Yjs provider that merges changes over HTTP, so collaborators can keep writing through a dropped connection.
 
-**[Gridline](https://github.com/LovjyotSingh/Gridline)** · Spreadsheet engine · [Live app](https://gridline-pearl.vercel.app/)<br>
+**[Gridline](https://github.com/LovjyotSingh/Gridline)** · Spreadsheet engine · [30-second walkthrough](https://lovjyotsingh.github.io/#gridline-demo) · [Live app](https://gridline-pearl.vercel.app/)<br>
 I wrote a formula parser and a dependency graph for a 10,000-row grid. Change one value and only the formulas that depend on it recalculate.
 
-**[OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI)** · Mock interviews · [Live app](https://offer-forge-ai.vercel.app/)<br>
+**[OfferForge AI](https://github.com/LovjyotSingh/OfferForge-AI)** · Mock interviews · [30-second walkthrough](https://lovjyotsingh.github.io/#offerforge-demo) · [Live app](https://offer-forge-ai.vercel.app/)<br>
 Practice an interview for your role and compare answers against a scoring rubric. The Node.js backend checks the model’s output and uses an atomic MongoDB update to prevent double grading.
+
+**[Payloom](https://github.com/LovjyotSingh/Payloom)** · Payment pages · [30-second walkthrough](https://lovjyotsingh.github.io/#payloom-demo) · [Live app](https://payloom-three.vercel.app/)<br>
+A JSON config defines the wallet form and its validation rules. The mock API reuses the original result when a successful request is retried with the same key.
 
 <details>
 <summary>More work, tools and background</summary>
 
-- **[Payloom](https://github.com/LovjyotSingh/payloom)** turns JSON into payment pages using 25 accessible React components. Repeated submissions produce a single result. [Live app](https://payloom-three.vercel.app/)
 - **[Algorithms](https://github.com/LovjyotSingh/Leetcode)** · 200+ problems solved.
 - **Languages** · Java, TypeScript, JavaScript, Python, SQL and C++.
 - **Web** · React, Next.js, Spring Boot, Spring Cloud, FastAPI, SQLAlchemy, Node.js and Express.
