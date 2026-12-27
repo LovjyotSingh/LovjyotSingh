@@ -29,7 +29,7 @@ I built the services in Java and Spring Boot, with a React frontend. Jenkins run
 
 </details>
 
-**[Hooklens](https://github.com/LovjyotSingh/Hooklens)** · Webhook inspector · [Live app](https://hooklens-black.vercel.app/)<br>
+**[Hooklens](https://github.com/LovjyotSingh/Hooklens)** · Webhook inspector · [30-second walkthrough](https://lovjyotsingh.github.io/#hooklens-demo) · [Live app](https://hooklens-black.vercel.app/)<br>
 Capture a request, check its signature and replay it against your server. I used Python, FastAPI and PostgreSQL to keep rate limits consistent across serverless instances.
 
 **[SyncFlow](https://github.com/LovjyotSingh/SyncFlow)** · Collaborative editor · [Live app](https://syncflow-sss.vercel.app/)<br>
